@@ -1,4 +1,4 @@
-﻿# InspectIQ - Intelligent CAD-to-Real Quality Inspection
+<img width="575" height="695" alt="image" src="https://github.com/user-attachments/assets/5ccece62-dc95-4f4d-8485-1d28dda2933d" />﻿# InspectIQ - Intelligent CAD-to-Real Quality Inspection
 
 InspectIQ compares a real photo of an assembly with its CAD render and reports, for every
 visible component, whether it is **present**, **missing** or **needs review**. It outputs annotated
@@ -19,7 +19,8 @@ python -m venv .venv
 pip install -r requirements.txt
 streamlit run app.py
 ```
-Open http://localhost:8501, choose a dataset and a real image in the sidebar, then press **Run Inspection**.
+Open https://inspectiq-eiefcmftzdnm9z2whhk8ba.streamlit.app/
+, choose a dataset and a real image in the sidebar, then press **Run Inspection**.
 Press Ctrl + C in the terminal to stop the app.
 
 Each case folder under `data/` holds four inputs: the real photo (`BG_*.png`), the CAD render (`FG_*.png`),
