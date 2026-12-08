@@ -90,3 +90,6 @@ Prints the per-part table and verdict, and saves annotated images and a CSV repo
 
 ## Sample outputs
 Annotated images and CSV reports for all five inputs are in docs/samples/.
+
+## Sample outputs
+Annotated images and CSV reports for all five inputs are in docs/samples/.
