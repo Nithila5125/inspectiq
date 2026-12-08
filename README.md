@@ -1,4 +1,4 @@
-<img width="575" height="695" alt="image" src="https://github.com/user-attachments/assets/5ccece62-dc95-4f4d-8485-1d28dda2933d" />﻿# InspectIQ - Intelligent CAD-to-Real Quality Inspection
+﻿# InspectIQ - Intelligent CAD-to-Real Quality Inspection
 
 InspectIQ compares a real photo of an assembly with its CAD render and reports, for every
 visible component, whether it is **present**, **missing** or **needs review**. It outputs annotated
