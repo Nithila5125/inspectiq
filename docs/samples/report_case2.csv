@@ -1,0 +1,9 @@
+id,display_name,name,kind,match_score,status,contour,detail,energy,offset_dev_px,reliability,reason
+2,Side cover-1,Side cover-1,body,0.998,PRESENT,0.998,0.986,0.499,18.4,normal,outline matches real edges for 100% of its length
+15,Bolts_M10_5,Bolts_M10_5,fastener,1.0,PRESENT,1.0,0.948,8.218,32.6,normal,"good match to CAD (shape 1.00, detail 1.00, energy 1.00 vs peers)"
+19,Bolts_M10_1,Bolts_M10_1,fastener,0.991,PRESENT,0.941,0.879,12.539,2.0,normal,"good match to CAD (shape 0.97, detail 1.00, energy 1.00 vs peers)"
+28,Bolts_M8_4,Bolts_M8_4,fastener,1.0,PRESENT,1.0,0.786,7.386,7.2,normal,"good match to CAD (shape 1.00, detail 1.00, energy 1.00 vs peers)"
+29,Bolts_M8_3,Bolts_M8_3,fastener,0.974,PRESENT,0.99,0.781,6.058,2.0,normal,"good match to CAD (shape 1.00, detail 1.00, energy 0.90 vs peers)"
+30,Bolts_M8_2,Bolts_M8_2,fastener,0.581,MISSING,0.504,0.575,2.817,32.6,normal,"weak match to CAD at expected location (shape 0.52, detail 0.73, energy 0.42 vs peers)"
+31,Bolts_M8_1,Bolts_M8_1,fastener,0.626,MISSING,0.546,0.558,3.843,26.9,normal,"weak match to CAD at expected location (shape 0.57, detail 0.71, energy 0.57 vs peers)"
+32,Box,Box,body,1.0,PRESENT,1.0,0.998,0.709,17.1,normal,outline matches real edges for 100% of its length

@@ -1,0 +1,15 @@
+id,display_name,name,kind,match_score,status,contour,detail,energy,offset_dev_px,reliability,reason
+2,box,box,body,1.0,PRESENT,1.0,0.747,0.502,15.0,normal,outline matches real edges for 100% of its length
+6,large_washer_5,large_washer_5,washer,0.862,PRESENT,0.422,0.542,1.501,73.6,normal,"good match to CAD (shape 0.87, detail 0.84, energy 0.89 (relative to peers))"
+7,large_washer_4,large_washer_4,washer,0.774,PRESENT,0.342,0.511,1.42,69.3,normal,"good match to CAD (shape 0.70, detail 0.79, energy 0.84 (relative to peers))"
+8,large_washer_3,large_washer_3,washer,1.0,PRESENT,0.512,0.646,1.684,80.0,normal,"good match to CAD (shape 1.00, detail 1.00, energy 1.00 (relative to peers))"
+9,large_washer_2,large_washer_2,washer,1.0,PRESENT,0.486,0.674,1.962,14.1,normal,"good match to CAD (shape 1.00, detail 1.00, energy 1.00 (relative to peers))"
+10,large_washer_1,large_washer_1,washer,1.0,PRESENT,0.62,0.705,2.16,0.0,normal,"good match to CAD (shape 1.00, detail 1.00, energy 1.00 (relative to peers))"
+16,M8_nuts_3,M8_nuts_3,fastener,0.927,PRESENT,0.491,0.577,2.475,0.0,normal,"good match to CAD (shape 0.92, detail 0.89, energy 1.00 (relative to peers))"
+22,hex_head_019,hex nut style 1 gradeab_iso-7_BRep_1.019,fastener,0.98,PRESENT,0.51,0.662,2.282,71.2,normal,"good match to CAD (shape 0.96, detail 1.00, energy 0.98 (relative to peers))"
+23,hex_head_020,hex nut style 1 gradeab_iso-7_BRep_1.020,fastener,1.0,PRESENT,0.533,0.656,2.561,22.1,normal,"good match to CAD (shape 1.00, detail 1.00, energy 1.00 (relative to peers))"
+24,hex_head_021,hex nut style 1 gradeab_iso-7_BRep_1.021,fastener,1.0,PRESENT,0.685,0.651,2.332,46.6,normal,"good match to CAD (shape 1.00, detail 1.00, energy 1.00 (relative to peers))"
+25,hex_head_017,hex nut style 1 gradeab_iso-7_BRep_1.017,fastener,0.959,PRESENT,0.563,0.614,2.164,56.9,normal,"good match to CAD (shape 1.00, detail 0.94, energy 0.93 (relative to peers))"
+26,hex_head_018,hex nut style 1 gradeab_iso-7_BRep_1.018,fastener,0.874,PRESENT,0.448,0.621,1.849,46.8,normal,"good match to CAD (shape 0.84, detail 0.95, energy 0.79 (relative to peers))"
+27,hex_head_003,hex nut style 1 gradeab_iso-7_BRep_1.003,fastener,0.967,REVIEW,0.863,0.93,2.028,35.8,low,"small/thin visible area, low reliability (good match to CAD (shape 1.00, detail 1.00, energy 0.87 (relative to peers)))"
+32,hex_head_028,hex nut style 1 gradeab_iso-7_BRep_1.028,fastener,1.0,PRESENT,0.607,0.836,3.89,4.0,normal,"good match to CAD (shape 1.00, detail 1.00, energy 1.00 (relative to peers))"
